@@ -1,5 +1,3 @@
 # Arkay
 
-分享科研工具、数据分析脚本和可复现示例。
-
-Research tools, analysis scripts, and reproducible examples.
+这里收录科研工具和数据分析项目。公开项目会附运行步骤、最小示例，以及适用的论文、数据或引用信息。
